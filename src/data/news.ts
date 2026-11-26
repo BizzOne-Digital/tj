@@ -13,6 +13,28 @@ export type NewsArticle = {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: "welcome-coach-christian-treon",
+    title: "Welcome to the Little Mounties, Coach Christian Treon!",
+    excerpt:
+      "Christian Treon joins the P-O Elementary Select Basketball Program as our 5th & 6th Grade Assistant Coach.",
+    image: "/images/news/coach-christian-treon.jpg",
+    content: `🏀 Welcome to the Little Mounties, Coach Christian Treon!
+
+Please join me in welcoming Christian Treon to the P-O Elementary Select Basketball Program as our 5th & 6th Grade Assistant Coach!
+
+Some of you may remember Christian from his playing days with the Central PA Lions. I had the opportunity to coach him for four years in AAU, and I'm excited to work with him again, this time on the bench.
+
+Christian is a recent Claysburg High School graduate who recently coached at Claysburg High School. He wants to coach at the high school level someday, and he'll work alongside me as he develops as a coach and helps our young Mounties grow as players and teammates.
+
+Congratulations, Christian! We're glad to have you in the P-O Basketball family. Good luck this season! 💙🤍
+
+Coach Anderson
+One Team. One Goal. One Purpose.`,
+    datePublished: "2026-11-27",
+    category: "Select Program",
+    featured: true,
+  },
+  {
     slug: "po-3-on-3-league-week-1-results",
     title: "P-O 3-on-3 League — Week 1 Results",
     excerpt:

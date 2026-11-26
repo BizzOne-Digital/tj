@@ -28,6 +28,9 @@ export const fall3On3NewsWeeks = [
 
 export const fall3On3NewsSlugs: Set<string> = new Set(fall3On3NewsWeeks.map((w) => w.slug));
 
+/** Other news articles whose image is a portrait graphic (shown uncropped). */
+const portraitGraphicSlugs: Set<string> = new Set(["welcome-coach-christian-treon"]);
+
 export function isFall3On3NewsSlug(slug: string): boolean {
-  return fall3On3NewsSlugs.has(slug);
+  return fall3On3NewsSlugs.has(slug) || portraitGraphicSlugs.has(slug);
 }

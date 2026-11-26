@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { PageHero, ContentSection, Accordion } from "@/components/ui/Section";
 import { ElementaryTabNav } from "@/components/layout/ProgramTabNav";
 import { ElementaryActionGallery } from "@/components/galleries/PublicFolderGallery";
@@ -18,6 +19,16 @@ export default function ElementaryLeaguePage() {
       <PageHero eyebrow="Leagues" title="P-O Elementary League" subtitle={elementaryLeaguePdf.welcome} />
       <ContentSection>
         <ElementaryTabNav currentPath="/leagues/elementary" />
+        <div className="mb-10 overflow-hidden rounded-lg shadow-sm">
+          <Image
+            src="/images/leagues/elementary-basketball-banner.jpg"
+            alt="Philipsburg-Osceola Elementary Basketball — Little Mounties. One Team. One Goal. One Purpose."
+            width={1672}
+            height={941}
+            className="h-auto w-full"
+            priority
+          />
+        </div>
         <PublicVideo
           src={publicMedia.elementaryActionVideo}
           title="P-O Elementary League Video"
