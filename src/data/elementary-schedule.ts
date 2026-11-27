@@ -206,7 +206,7 @@ export function getElementarySchedule(seasonId: ElementarySeasonId): ElementaryS
 export type GameResultsWeek = {
   week: number;
   label: string;
-  scores: { game: string; score?: string }[];
+  scores: { game: string; score?: string; videoUrl?: string }[];
   playersOfTheGame: string[];
 };
 
@@ -219,9 +219,20 @@ function emptyResultsWeeks(): GameResultsWeek[] {
   }));
 }
 
+/** Week #1 (11-21-26) game videos for the 2026–27 season. */
+function withWeek1Videos(weeks: GameResultsWeek[]): GameResultsWeek[] {
+  weeks[0].scores = [
+    { game: "Pre-K Game: Morning Grind vs Manning Photography (11-21-26)", videoUrl: "https://youtu.be/Zd3P9LPSVwk" },
+    { game: "K-2nd Grade Game: Nittany vs PA Warhawks, 4pm (11-21-26)", videoUrl: "https://youtu.be/tcUF8KHjWXA" },
+    { game: "K-2nd Grade Game: Nittany vs Glenn O. Hawbaker, 5pm (11-21-26)", videoUrl: "https://youtu.be/dpTjhNtL4AM" },
+    { game: "3rd-6th Grade Game: Mo Valley AMVETS vs Lee Industries, 6pm (11-21-26)", videoUrl: "https://youtu.be/4qrVAxF9fbo" },
+  ];
+  return weeks;
+}
+
 const gameResultsBySeason: Record<ElementarySeasonId, GameResultsWeek[]> = {
   "2025-26": emptyResultsWeeks(),
-  "2026-27": emptyResultsWeeks(),
+  "2026-27": withWeek1Videos(emptyResultsWeeks()),
 };
 
 export function getGameResultsWeeks(seasonId: ElementarySeasonId): GameResultsWeek[] {

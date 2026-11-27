@@ -16,6 +16,19 @@ function WeekResults({ week }: { week: GameResultsWeek }) {
                 <li key={i}>
                   {s.game}
                   {s.score ? ` — ${s.score}` : ""}
+                  {s.videoUrl && (
+                    <>
+                      {" — "}
+                      <a
+                        href={s.videoUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-semibold text-electric-blue hover:underline"
+                      >
+                        Watch Game Video
+                      </a>
+                    </>
+                  )}
                 </li>
               ))}
             </ul>
