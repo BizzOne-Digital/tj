@@ -226,6 +226,7 @@ function withWeek1Videos(weeks: GameResultsWeek[]): GameResultsWeek[] {
     { game: "K-2nd Grade Game: Nittany vs PA Warhawks, 4pm (11-21-26)", videoUrl: "https://youtu.be/tcUF8KHjWXA" },
     { game: "K-2nd Grade Game: Nittany vs Glenn O. Hawbaker, 5pm (11-21-26)", videoUrl: "https://youtu.be/dpTjhNtL4AM" },
     { game: "3rd-6th Grade Game: Mo Valley AMVETS vs Lee Industries, 6pm (11-21-26)", videoUrl: "https://youtu.be/4qrVAxF9fbo" },
+    { game: "3rd-6th Grade Game: Luzier Cleaning Service vs Alexander Property and Repair & Restoration, 7pm (11-21-26)", videoUrl: "https://youtu.be/lhGZr-erThc" },
   ];
   return weeks;
 }
