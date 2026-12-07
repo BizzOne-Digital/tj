@@ -228,7 +228,7 @@ function withResults2026_27(weeks: GameResultsWeek[]): GameResultsWeek[] {
     { game: "K-2nd Grade, 4pm: Nittany Minimart vs PA Warhawks", score: "PA Warhawks 18, Nittany Minimart 12", videoUrl: "https://youtu.be/tcUF8KHjWXA" },
     { game: "K-2nd Grade, 5pm: Nittany Minimart vs Glenn O. Hawbaker", score: "Glenn O. Hawbaker 14, Nittany Minimart 12", videoUrl: "https://youtu.be/dpTjhNtL4AM" },
     { game: "3rd-6th Grade, 6pm: Moshannon Valley AMVETS vs Lee Industries", score: "AMVETS 55, Lee Industries 53", videoUrl: "https://youtu.be/4qrVAxF9fbo" },
-    { game: "3rd-6th Grade, 7pm: Luzier Cleaning Service vs Alexander B", score: "Luzier 40, Alexander B 31", videoUrl: "https://youtu.be/lhGZr-erThc" },
+    { game: "3rd-6th Grade, 7pm: Luzier Cleaning Service vs Alexander Property and Repair & Restoration", score: "Luzier 40, Alexander Property and Repair & Restoration 31", videoUrl: "https://youtu.be/lhGZr-erThc" },
   ];
   weeks[0].playersOfTheGame = [
     "Pre-K: Maverick Foster (6 pts)",
@@ -237,7 +237,7 @@ function withResults2026_27(weeks: GameResultsWeek[]): GameResultsWeek[] {
   ];
   weeks[0].graphics = [
     { division: "3rd-6th Grade", src: "/images/elementary-results/2026-27/week-1/3-6-league-records.jpg", alt: "Week 1 league records, 3rd-6th grade" },
-    { division: "3rd-6th Grade", src: "/images/elementary-results/2026-27/week-1/3-6-luzier-vs-alexander-b.jpg", alt: "Week 1 game breakdown: Luzier Cleaning Service vs Alexander B" },
+    { division: "3rd-6th Grade", src: "/images/elementary-results/2026-27/week-1/3-6-luzier-vs-alexander-b.jpg", alt: "Week 1 game breakdown: Luzier Cleaning Service vs Alexander Property and Repair & Restoration" },
     { division: "3rd-6th Grade", src: "/images/elementary-results/2026-27/week-1/3-6-amvets-vs-lee.jpg", alt: "Week 1 game breakdown: Moshannon Valley AMVETS vs Lee Industries" },
     { division: "K-2nd Grade", src: "/images/elementary-results/2026-27/week-1/k-2-league-records.jpg", alt: "Week 1 league records, K-2nd grade" },
     { division: "K-2nd Grade", src: "/images/elementary-results/2026-27/week-1/k-2-hawbaker-vs-nittany.jpg", alt: "Week 1 game breakdown: Glenn O. Hawbaker vs Nittany Minimart" },
@@ -249,7 +249,7 @@ function withResults2026_27(weeks: GameResultsWeek[]): GameResultsWeek[] {
     { game: "Pre-K: Morning Grind vs Manning Photography", score: "Manning Photography 24, Morning Grind 22" },
     { game: "K-2nd Grade: PA Warhawks vs Glenn O. Hawbaker", score: "PA Warhawks 20, Glenn O. Hawbaker 18" },
     { game: "K-2nd Grade: Glenn O. Hawbaker vs Nittany Minimart", score: "Glenn O. Hawbaker 34, Nittany Minimart 32" },
-    { game: "3rd-6th Grade: Moshannon Valley AMVETS vs Alexander B", score: "AMVETS 42, Alexander B 19" },
+    { game: "3rd-6th Grade: Moshannon Valley AMVETS vs Alexander Property and Repair & Restoration", score: "AMVETS 42, Alexander Property and Repair & Restoration 19" },
     { game: "3rd-6th Grade: Luzier Cleaning Service vs Lee Industries", score: "Luzier 51, Lee Industries 46" },
   ];
   weeks[1].playersOfTheGame = [
@@ -259,7 +259,7 @@ function withResults2026_27(weeks: GameResultsWeek[]): GameResultsWeek[] {
   ];
   weeks[1].graphics = [
     { division: "3rd-6th Grade", src: "/images/elementary-results/2026-27/week-2/3-6-league-records.jpg", alt: "Week 2 league records, 3rd-6th grade" },
-    { division: "3rd-6th Grade", src: "/images/elementary-results/2026-27/week-2/3-6-amvets-vs-alexander-b.jpg", alt: "Week 2 game breakdown: Moshannon Valley AMVETS vs Alexander B" },
+    { division: "3rd-6th Grade", src: "/images/elementary-results/2026-27/week-2/3-6-amvets-vs-alexander-b.jpg", alt: "Week 2 game breakdown: Moshannon Valley AMVETS vs Alexander Property and Repair & Restoration" },
     { division: "3rd-6th Grade", src: "/images/elementary-results/2026-27/week-2/3-6-luzier-vs-lee.jpg", alt: "Week 2 game breakdown: Luzier Cleaning Service vs Lee Industries" },
     { division: "K-2nd Grade", src: "/images/elementary-results/2026-27/week-2/k-2-league-records.jpg", alt: "Week 2 league records, K-2nd grade" },
     { division: "K-2nd Grade", src: "/images/elementary-results/2026-27/week-2/k-2-warhawks-vs-hawbaker.jpg", alt: "Week 2 game breakdown: PA Warhawks vs Glenn O. Hawbaker" },
@@ -271,7 +271,7 @@ function withResults2026_27(weeks: GameResultsWeek[]): GameResultsWeek[] {
     { game: "Pre-K: Morning Grind vs Manning Photography", score: "Morning Grind 18, Manning Photography 2" },
     { game: "K-2nd Grade: PA Warhawks vs Glenn O. Hawbaker", score: "Glenn O. Hawbaker 22, PA Warhawks 10" },
     { game: "K-2nd Grade: PA Warhawks vs Nittany Minimart", score: "PA Warhawks 26, Nittany Minimart 6" },
-    { game: "3rd-6th Grade: Alexander B vs Lee Industries", score: "Alexander B 40, Lee Industries 30" },
+    { game: "3rd-6th Grade: Alexander Property and Repair & Restoration vs Lee Industries", score: "Alexander Property and Repair & Restoration 40, Lee Industries 30" },
     { game: "3rd-6th Grade: Luzier Cleaning Service vs Moshannon Valley AMVETS", score: "Luzier 54, AMVETS 45" },
   ];
   weeks[2].playersOfTheGame = [
@@ -281,7 +281,7 @@ function withResults2026_27(weeks: GameResultsWeek[]): GameResultsWeek[] {
   ];
   weeks[2].graphics = [
     { division: "3rd-6th Grade", src: "/images/elementary-results/2026-27/week-3/3-6-league-records.jpg", alt: "Week 3 league records, 3rd-6th grade" },
-    { division: "3rd-6th Grade", src: "/images/elementary-results/2026-27/week-3/3-6-alexander-b-vs-lee.jpg", alt: "Week 3 game breakdown: Alexander B vs Lee Industries" },
+    { division: "3rd-6th Grade", src: "/images/elementary-results/2026-27/week-3/3-6-alexander-b-vs-lee.jpg", alt: "Week 3 game breakdown: Alexander Property and Repair & Restoration vs Lee Industries" },
     { division: "3rd-6th Grade", src: "/images/elementary-results/2026-27/week-3/3-6-luzier-vs-amvets.jpg", alt: "Week 3 game breakdown: Luzier Cleaning Service vs Moshannon Valley AMVETS" },
     { division: "K-2nd Grade", src: "/images/elementary-results/2026-27/week-3/k-2-league-records.jpg", alt: "Week 3 league records, K-2nd grade" },
     { division: "K-2nd Grade", src: "/images/elementary-results/2026-27/week-3/k-2-warhawks-vs-hawbaker.jpg", alt: "Week 3 game breakdown: PA Warhawks vs Glenn O. Hawbaker" },
